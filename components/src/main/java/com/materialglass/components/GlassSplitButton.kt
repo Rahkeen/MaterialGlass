@@ -1,4 +1,4 @@
-package dev.supergooey.materialglass.components
+package com.materialglass.components
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring

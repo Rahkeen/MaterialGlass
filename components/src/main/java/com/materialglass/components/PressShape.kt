@@ -1,4 +1,4 @@
-package dev.supergooey.materialglass.components
+package com.materialglass.components
 
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -59,7 +59,7 @@ internal fun GlassConfig.sizedFor(height: Dp): GlassConfig {
  *   the same height gets equally taller. Neighbors give the room up along
  *   the layout axis only.
  */
-internal object PressShape {
+object PressShape {
     /**
      * How much a fully pressed piece scales up. About the split button's
      * Medium label side (12dp on ~90dp).

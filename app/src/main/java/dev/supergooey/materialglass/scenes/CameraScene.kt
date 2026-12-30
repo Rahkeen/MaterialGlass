@@ -35,11 +35,11 @@ import androidx.compose.ui.unit.dp
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.ui.compose.ContentFrame
 import androidx.media3.ui.compose.SURFACE_TYPE_TEXTURE_VIEW
-import dev.supergooey.materialglass.components.GlassButtonGroup
-import dev.supergooey.materialglass.components.GlassButtonGroupDefaults
-import dev.supergooey.materialglass.components.GlassIconButton
-import dev.supergooey.materialglass.components.GlassSplitButtonDefaults
-import dev.supergooey.materialglass.components.GlassButtonSize
+import com.materialglass.components.GlassButtonGroup
+import com.materialglass.components.GlassButtonGroupDefaults
+import com.materialglass.components.GlassIconButton
+import com.materialglass.components.GlassSplitButtonDefaults
+import com.materialglass.components.GlassButtonSize
 import dev.supergooey.materialglass.ui.theme.SharedTheme
 
 /** The "lens": a portrait 1080p clip of flowers against the sky, from Mixkit's free stock library. */

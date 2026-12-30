@@ -43,14 +43,14 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import coil3.compose.AsyncImage
 import dev.supergooey.materialglass.R
-import dev.supergooey.materialglass.components.GlassFloatingToolbarDefaults
-import dev.supergooey.materialglass.components.GlassToolbarItem
-import dev.supergooey.materialglass.components.GlassHorizontalFloatingToolbar
-import dev.supergooey.materialglass.components.GlassRadialMenu
-import dev.supergooey.materialglass.components.GlassRadialMenuDefaults
-import dev.supergooey.materialglass.components.GlassRadialMenuItem
-import dev.supergooey.materialglass.components.GlassRadialMenuState
-import dev.supergooey.materialglass.components.glassRadialMenuSource
+import com.materialglass.components.GlassFloatingToolbarDefaults
+import com.materialglass.components.GlassToolbarItem
+import com.materialglass.components.GlassHorizontalFloatingToolbar
+import com.materialglass.components.GlassRadialMenu
+import com.materialglass.components.GlassRadialMenuDefaults
+import com.materialglass.components.GlassRadialMenuItem
+import com.materialglass.components.GlassRadialMenuState
+import com.materialglass.components.glassRadialMenuSource
 import dev.supergooey.materialglass.ui.theme.SharedTheme
 import dev.supergooey.materialglass.ui.theme.ThemeSettings
 

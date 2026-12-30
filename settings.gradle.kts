@@ -20,4 +20,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "MaterialGlass"
-include(":app", ":glass")
+include(":glass", ":components", ":app")

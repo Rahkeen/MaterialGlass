@@ -1,4 +1,4 @@
-package dev.supergooey.materialglass.components
+package com.materialglass.components
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable

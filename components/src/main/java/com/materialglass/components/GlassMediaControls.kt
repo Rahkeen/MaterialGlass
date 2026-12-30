@@ -1,4 +1,4 @@
-package dev.supergooey.materialglass.components
+package com.materialglass.components
 
 import androidx.compose.animation.Crossfade
 import androidx.compose.animation.animateColorAsState
