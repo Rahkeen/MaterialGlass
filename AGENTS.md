@@ -1,14 +1,14 @@
 # Material Glass: guide for agents
 
 Liquid glass components for Material 3 Expressive in Jetpack Compose, plus a
-sample app. One Gradle module (`:app`); the library-shaped code and the
-sample live in separate packages under `dev.supergooey.materialglass`.
+sample app. The renderer lives in the `:glass` Android library module and the
+sample app lives in `:app`.
 
 ## Layout
 
 | Package | What's there | Depends on |
 |---|---|---|
-| `glass/` | The rendering engine: `GlassScope`, `Modifier.glass`, `GlassGroup`, `GlassAppearance`, the AGSL shader | Compose only |
+| `:glass` | The rendering engine: `GlassEffect`, `Modifier.glass`, `GlassConfig`, and the AGSL shader | Compose only |
 | `components/` | The glass components (`Glass*.kt`) and the shared press geometry (`PressShape`, `PressSpring`) | `glass/` |
 | `ui/theme/` | `MaterialGlassTheme`, the shared `ThemeSettings` + `SharedTheme`, seeds, type | Material Kolor |
 | `playground/` | One tuning page per component (`*Playground.kt`), built on `ComponentPlayground` and the controls in `Controls.kt` | everything above |
@@ -19,12 +19,12 @@ Keep that direction: `glass/` and `components/` never import from
 
 ### The engine in brief
 
-- `GlassScope { … }` draws its content as the backdrop, then every glass
+- `GlassEffect { … }` draws its content as the backdrop, then every glass
   element in it on top, refracting that backdrop. Glass is lifted into an
   overlay, so it can sit anywhere in the scope's tree.
-- `Modifier.glass(corners, tint, group, scale, appearance, mergeRadius)` makes
+- `Modifier.glass(config, corners, tint, group, scale, mergeRadius)` makes
   a node glass. Its content draws on top of the glass.
-- Shapes sharing a `GlassGroup` render as one smooth-union surface and blob
+- Shapes sharing a group key render as one smooth-union surface and blob
   together within the merge radius. At most `MAX_GLASS_SHAPES` (8) per group.
 - `GlassShader.kt` holds the AGSL source. `GlassScopeNode` gathers shapes and
   feeds it; `GlassElementNode` is one element; `GlassBackdrop` captures what's
@@ -34,8 +34,8 @@ Keep that direction: `glass/` and `components/` never import from
 
 Each component file follows the same shape: a `…Colors` data class, a
 `…Defaults` object (sizes, colors, `Appearance`, `TravelMergeRadius`,
-springs), and a `GlassScope.Glass…()` composable. All of them must be called
-inside a `GlassScope`.
+springs), and a `Glass…()` composable. All of them must be called
+inside a `GlassEffect`.
 
 ## Building and running
 

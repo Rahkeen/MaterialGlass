@@ -1,5 +1,7 @@
 package dev.supergooey.materialglass.scenes
 
+import com.materialglass.glass.GlassEffect
+
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -42,7 +44,6 @@ import dev.supergooey.materialglass.components.GlassMediaControlsDefaults
 import dev.supergooey.materialglass.components.GlassSplitButton
 import dev.supergooey.materialglass.components.GlassSplitButtonDefaults
 import dev.supergooey.materialglass.components.GlassButtonSize
-import dev.supergooey.materialglass.glass.GlassScope
 import dev.supergooey.materialglass.ui.theme.SharedTheme
 import dev.supergooey.materialglass.ui.theme.ThemeSettings
 import dev.supergooey.materialglass.playground.SampleToolbarButtons
@@ -73,7 +74,7 @@ fun ComponentLineupScene() {
     var contentSize by remember { mutableStateOf(IntSize.Zero) }
 
     SharedTheme {
-        GlassScope(modifier = Modifier.fillMaxSize()) {
+        GlassEffect(modifier = Modifier.fillMaxSize()) {
             Box(
                 modifier = Modifier
                     .fillMaxSize()

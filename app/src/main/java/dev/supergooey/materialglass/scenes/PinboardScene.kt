@@ -1,5 +1,7 @@
 package dev.supergooey.materialglass.scenes
 
+import com.materialglass.glass.GlassEffect
+
 import androidx.annotation.DrawableRes
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -49,7 +51,6 @@ import dev.supergooey.materialglass.components.GlassRadialMenuDefaults
 import dev.supergooey.materialglass.components.GlassRadialMenuItem
 import dev.supergooey.materialglass.components.GlassRadialMenuState
 import dev.supergooey.materialglass.components.glassRadialMenuSource
-import dev.supergooey.materialglass.glass.GlassScope
 import dev.supergooey.materialglass.ui.theme.SharedTheme
 import dev.supergooey.materialglass.ui.theme.ThemeSettings
 
@@ -94,7 +95,7 @@ private fun Pinboard(dark: Boolean, onToggleDark: () -> Unit) {
     // Far enough down to take the toolbar all the way off screen.
     val toolbarExit = navBar + ToolbarBottomGap + GlassFloatingToolbarDefaults.ContainerHeight + 16.dp
 
-    GlassScope(
+    GlassEffect(
         modifier = Modifier
             .fillMaxSize()
             .background(MaterialTheme.colorScheme.surface),
@@ -176,7 +177,7 @@ private val Destinations = listOf(
  * in tertiary.
  */
 @Composable
-private fun GlassScope.PinboardToolbar(glass: GlassTint, onFabClick: () -> Unit, modifier: Modifier = Modifier) {
+private fun PinboardToolbar(glass: GlassTint, onFabClick: () -> Unit, modifier: Modifier = Modifier) {
     var selected by remember { mutableIntStateOf(0) }
     GlassHorizontalFloatingToolbar(
         showFab = selected == 0,
